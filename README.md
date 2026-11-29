@@ -22,17 +22,3 @@ To make the gameplay more engaging and create a clear sense of progression, I tu
    * **設計原因**：若只有物品變多，玩家只要盲目連點就能拿高分；提高炸彈比例能製造「風險與報酬」的抉擇，玩家必須精準閃避炸彈才能保住高分。
 
 
-used code to achieve this:
-
-if (gameDuration < 20f) {
-    // Final 20 seconds: Fever Mode
-    itemGenerator.interval = 0.4f;
-    itemGenerator.speed = 0.12f;
-    itemGenerator.bombRate = 0.5f;
-} else if (gameDuration < 40f) {
-    // Mid-game: Faster pace
-    itemGenerator.interval = 0.7f;
-    itemGenerator.speed = 0.08f;
-    itemGenerator.bombRate = 0.35f;
-}
-
